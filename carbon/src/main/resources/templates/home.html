@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+    <title>CarbonPredictionPage</title>
+</head>
+<body>
+<h2>
+    Carbon Prediction Application
+</h2>
+<form th:action = "@{/Data}" th:object="${energy}" method="post">
+    <label>ElectricityConsumed :</label>
+    <br><input type="number" th:field="*{electricityConsumed}"/></br></br></br>
+    <label>PetrolConsumed :</label>
+    <br><input type="number" th:field="*{PetrolConsumed}"/></br></br><br>
+    <label>wastage</label>
+    <br><input type="number" th:field="*{wastage}"/></br></br></br>
+    <button type="submit">Calculate</button>
+
+</form>
+</body>
+</html>
